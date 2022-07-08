@@ -9,5 +9,5 @@
 
 ## Help/About
 
-* [Support Request](https://github.com/bloomkd46/homebridge-XfinityHome/issues/new/choose)
-* [Changelog](https://github.com/bloomkd46/homebridge-XfinityHome/blob/latest/CHANGELOG.md)
+* [Support Request](https://github.com/bloomkd46/homebridge-AladdinConnect/issues/new/choose)
+* [Changelog](https://github.com/bloomkd46/homebridge-AladdinConnect/blob/latest/CHANGELOG.md)
